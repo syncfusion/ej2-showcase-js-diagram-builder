@@ -43,6 +43,15 @@ input, button, select, textarea {
     width: 100%;
 }
 
+.db-page-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    margin: 0;
+    padding: 8px 20px;
+}
+
 .db-menu-container,
 .db-diagram-name-container {
     height: 32px;
@@ -1028,6 +1037,11 @@ input, button, select, textarea {
 .db-prop-header-text {
     font-weight: 500;
     font-size: 13px;
+}
+
+h2.db-prop-header-text {
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 .db-prop-row {
